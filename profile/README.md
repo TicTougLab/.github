@@ -12,7 +12,8 @@
   <p>Less friction. More time to build.</p>
 
   <p>
-    <a href="https://github.com/orgs/TicTougLab/repositories"><strong>Explore repositories</strong></a>
+    <a href="https://github.com/orgs/TicTougLab/repositories"><strong>Explore repositories</strong></a> ·
+    <a href="https://github.com/TicTougLab/community"><strong>Join the community</strong></a>
   </p>
 </div>
 
